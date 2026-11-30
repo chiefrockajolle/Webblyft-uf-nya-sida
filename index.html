@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Unbounded:wght@400;600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=aed54ff9">
+  <link rel="stylesheet" href="style.css?v=6a204623">
   <script>try{if(sessionStorage.getItem('webblyft-intro')||location.hash)document.documentElement.classList.add('no-intro')}catch(e){}</script>
 </head>
 <body class="is-loading">
@@ -132,7 +132,7 @@
             </button>
           </div>
         </div>
-        <div class="process__track" tabindex="0" role="region" aria-label="Stegen, bläddra i sidled" data-cursor="Dra">
+        <div class="process__track swipe" tabindex="0" role="region" aria-label="Stegen, bläddra i sidled" data-cursor="Dra">
           <article class="step">
             <span class="step__num">1</span>
             <h3>Vi pratar</h3>
@@ -166,7 +166,7 @@
         <p>Företagen är påhittade, men sidorna fungerar på riktigt. Den ena visar vad som ingår i Standard, den andra vad vi kan bygga i Premium.</p>
       </div>
 
-      <div class="examples">
+      <div class="examples swipe" aria-label="Exempelsidor, svep i sidled">
         <a class="example" href="exempel/standard/index.html" data-cursor="Öppna">
           <div class="example__window">
             <div class="example__bar"><i></i><i></i><i></i><span>klintensmaleri.se</span></div>
@@ -203,7 +203,7 @@
         <p>Varje hemsida blir olika, så priset anpassas efter vad ni vill ha. Se paketen som en startpunkt. Vi går igenom allt tillsammans och ni får ett pris innan vi börjar.</p>
       </div>
 
-      <div class="plans">
+      <div class="plans swipe" aria-label="Paket, svep i sidled">
         <article class="plan plan--uf">
           <h3 class="plan__name">UF-paketet</h3>
           <p class="plan__for">För andra UF-företag</p>
@@ -255,7 +255,7 @@
         <h2 class="h2">Tre ungdomar bakom skärmen</h2>
         <p>Webblyft är ett UF-företag som drivs av oss tre. Ni pratar alltid direkt med någon av oss, aldrig med en växel.</p>
       </div>
-      <div class="team__grid">
+      <div class="team__grid swipe" aria-label="Teamet, svep i sidled">
         <figure class="person">
           <div class="person__img"><img src="assets/bilder/ludvig.jpg" alt="Ludvig" loading="lazy" width="800" height="1000"></div>
           <figcaption>
@@ -349,6 +349,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="content.js?v=de9da6a0"></script>
+  <script src="mobile.js?v=8c1d70fa"></script>
   <script src="main.js?v=ff01251e"></script>
 </body>
 </html>

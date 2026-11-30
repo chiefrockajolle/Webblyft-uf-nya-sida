@@ -942,3 +942,79 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   .orb, .fx__ring { animation: none; }
 }
+
+/* =========================================================
+   Mobil: sveprader, utfällbar lista och tryckkänsla
+   ========================================================= */
+.swipe-dots { display: none; }
+
+@media (max-width: 860px) {
+  .swipe {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 12px;
+    width: auto !important;
+    max-width: none !important;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 4px var(--gutter) 8px;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * {
+    flex: 0 0 84%;
+    width: auto !important;
+    min-width: 0;
+    scroll-snap-align: start;
+    margin-top: 0 !important;
+  }
+  .team__grid.swipe > * { flex-basis: 72%; }
+  .plans.swipe { align-items: stretch; }
+  .step { min-height: 300px; }
+
+  .swipe-dots {
+    display: flex; justify-content: center; gap: 8px;
+    margin-top: 18px;
+  }
+  .swipe-dots button {
+    width: 8px; height: 8px; padding: 0;
+    border: 0; border-radius: 999px;
+    background: currentColor; opacity: .3;
+    transition: width .35s var(--ease), opacity .35s;
+  }
+  .swipe-dots button.is-active { width: 26px; opacity: 1; }
+
+  /* Vad ingår: rubrikerna fälls ut */
+  .inc { gap: 0; padding: 22px 0; }
+  .inc__title { display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .inc__title::after {
+    content: ""; flex: none;
+    width: 28px; height: 28px; border-radius: 50%;
+    border: 1.5px solid var(--line-dark);
+    background:
+      linear-gradient(currentColor, currentColor) center / 11px 1.5px no-repeat,
+      linear-gradient(currentColor, currentColor) center / 1.5px 11px no-repeat;
+    transition: transform .4s var(--ease), background-color .3s;
+  }
+  .inc.is-open .inc__title::after { transform: rotate(45deg); background-color: var(--signal); border-color: var(--signal); }
+  .inc__text {
+    max-height: 0; overflow: hidden;
+    opacity: 0;
+    transition: max-height .5s var(--ease), opacity .35s, margin .5s var(--ease);
+  }
+  .inc.is-open .inc__text { max-height: 12em; opacity: 1; margin-top: 10px; }
+  .inc.is-open::before { transform: scaleX(1); }
+
+  /* Kort och knappar ger efter lite när man trycker */
+  .btn, .step, .plan, .example__window, .person__img, .process__btn, .swipe-dots button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active, .plan:active, .example:active .example__window, .step:active, .person:active .person__img {
+    transform: scale(.97);
+    transition: transform .15s ease;
+  }
+}
