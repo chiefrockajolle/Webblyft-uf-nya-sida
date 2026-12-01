@@ -18,12 +18,13 @@
   },
   "process": {
     "rubrik": "Så går det till",
-    "ingress": "Fyra steg från första samtal till färdig sida.",
+    "ingress": "Fem steg från första samtal till en sida ni kan sköta själva.",
     "steg": [
       { "titel": "Vi pratar", "text": "Ett kort möte eller samtal där ni berättar om företaget, era kunder och vad sidan ska hjälpa till med." },
       { "titel": "Vi designar", "text": "Ni får ett designförslag att tycka till om. Vi justerar tills det känns rätt." },
       { "titel": "Vi bygger", "text": "Sidan byggs, testas på mobil och dator och fylls med er text och era bilder." },
-      { "titel": "Ni syns", "text": "Vi hittar och kopplar er domän och sidan går live. Klar att dela med kunderna." }
+      { "titel": "Ni syns", "text": "Vi hittar och kopplar er domän och sidan går live. Klar att dela med kunderna." },
+      { "titel": "Ni tar över", "text": "Ni får en enkel inloggning där ni själva kan ändra texter, byta bilder och lägga till eller ta bort saker, utan att kunna koda. Vill ni hellre att vi gör det, så hjälper vi till." }
     ]
   },
   "koncept": {
